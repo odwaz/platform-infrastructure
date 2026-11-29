@@ -152,3 +152,5 @@ mismatch shows in the app's image workflow as `Not authorized to perform sts:Ass
 4. Plan and apply, then `kubectl apply -f modules/app-stack/cluster/storageclass-gp3.yaml` on the new cluster.
 
 `app-stack` references the other modules by relative path, so one `app-stack-vX.Y.Z` tag pins the whole stack.
+
+Building, bootstrapping and tearing down a stack, step by step: [docs/RUNBOOK.md](docs/RUNBOOK.md).
